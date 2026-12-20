@@ -11,9 +11,22 @@ To write a Python program that creates a **Student** class with a **default cons
 5. **Execute the Program**: Instantiate the `Student` class and call the `show` method.
 
 ## 🧾 Program
+```
+class Student:
+    def __init__(self):
+        self.a = input("Enter student name: ")
 
-Add code here
+    def show(self):
+        print("This is non-parameterized constructor")
+        print("Welcome", self.a)
+
+s = Student()
+s.show()
+```
 
 ## Output
+<img width="575" height="120" alt="image" src="https://github.com/user-attachments/assets/991de32e-56ea-42c5-8a8c-12f0a449ef94" />
+
 
 ## Result
+Thus, the Python program to create a Student class using a default constructor and display a welcome message was executed successfully.
