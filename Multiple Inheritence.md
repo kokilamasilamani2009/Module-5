@@ -50,8 +50,10 @@ print("Subtraction:", obj.Subtraction(a, b))
 print("Division:", obj.Division(a, b))
 ```
 ## Output Example
+
 <img width="958" height="190" alt="image" src="https://github.com/user-attachments/assets/dd68b809-47af-4fbd-a0f3-39af74a89c0c" />
-##Result
+
+## Result
 Thus, the Python program to perform addition, subtraction and division using Multiple Inheritance was executed successfully.
 
 
